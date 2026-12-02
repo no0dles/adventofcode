@@ -2,8 +2,10 @@
   "name": "node-adventofcode",
   "version": "1.0.0",
   "scripts": {
+    "new": "tsx scripts/new-day.ts",
     "prettier": "prettier -w src/**",
     "test": "node --import tsx --test-reporter spec --test src/*/*.spec.ts",
+    "test:2026": "node --import tsx --test-reporter spec --test src/2026/*.spec.ts",
     "test:2024": "node --import tsx --test-reporter spec --test src/2024/*.spec.ts",
     "test:2023": "node --import tsx --test-reporter spec --test src/2023/*.spec.ts",
     "test:2021": "node --import tsx --test-reporter spec --test src/2021/*.spec.ts",
